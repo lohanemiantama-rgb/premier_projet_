@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes contacts </title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <h1>Me contacter</h1>
+    <p>Brazzaville, République du Congo</p>
+   <p>Téléphone: <a href="tel:+242068882292">06 888 22 92</a></p>
+   <P>Courriel <a href="lohanemiantama@gmail.com">lohane.miantama@exemple.com </a></P>
+   <p><a href="index.html"> retour à l'acceuil </a></p>
+   <h2>Ecrivez-moi</Ecrire-></h2>
+   <form action="mailto:lohanemiantama@gmail.com" method="post" enctype="text/plain">
+    <label for="nom"MIANTAMA></label>
+    <input type="text" name="nom" id="nom " required>
+
+    <label for="courriel">lohane.miantama@monsite-exemple.com</label>
+     <input type="email" name="courriel" id="courriel"required>
+
+     <label for="objet">objet</label>
+     <select name="objet" id="objet"> 
+     <option>Proposition de stage</option>
+     <option>Projet Web</option>
+     <option>Autre</option>
+    </select>
+
+    <label for="message">Votre message</label>
+    <textarea name="message" id="message" rows="5" maxlength="500"required></textarea>
+
+    <label> <input type="checkbox" name="copie">Recevoir une copie </label>
+
+<button type="submit">Envoyer</button>
+   </form>
+   <p><a href="index.html">Retour à l'acceuil</a></p>
+</body>
+</html>
